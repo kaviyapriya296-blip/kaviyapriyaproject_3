@@ -128,6 +128,4 @@ High-income and high-spending customers.
 
 This project demonstrates the use of SQL for data analysis using a real-world marketing campaign dataset. It helped develop practical knowledge of data retrieval, filtering, grouping, joins, subqueries, aggregate functions, views, and query optimization.The analysis provides useful insights into customer behaviour and marketing campaign performance.
 
-Customer analysis using SQL views.
 
-Query optimization using indexes.
